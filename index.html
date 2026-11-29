@@ -2,21 +2,99 @@
 <html lang="uk">
 <head>
 <meta charset="UTF-8">
-<title>Мої команди термінала</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Картка співробітника</title>
+<style>
+body {
+text-align: center;
+color: #909090;
+font-family: Arial, sans-serif;
+background-color: #f4f5f7;
+margin: 0;
+padding: 40px 20px;
+}
+
+h1 {
+color: #333;
+margin-bottom: 30px;
+}
+
+.card {
+width: 400px;
+padding: 16px;
+border-radius: 16px;
+box-shadow: 0 4px 30px #32326440;
+background-color: #ffffff;
+margin: 0 auto;
+text-align: center;
+box-sizing: border-box;
+}
+
+.card img {
+width: 100%;
+height: 320px;
+object-fit: cover;
+border-radius: 8px;
+display: block;
+}
+
+.card h3 {
+color: #222;
+margin: 16px 0 6px 0;
+font-size: 20px;
+}
+
+.card .role {
+font-weight: bold;
+color: #444;
+margin-bottom: 8px;
+}
+
+.card .description {
+font-size: 14px;
+line-height: 1.4;
+margin-bottom: 16px;
+}
+
+.card hr {
+border: none;
+border-top: 1px solid #e0e0e0;
+margin: 16px 0 12px 0;
+}
+
+.card-footer {
+text-align: right;
+}
+
+.card a {
+color: #e286bc;
+text-decoration: none;
+font-weight: 500;
+font-size: 15px;
+}
+
+.card a:hover {
+text-decoration: underline;
+}
+</style>
 </head>
 <body>
-<h1>Команди термінала та Git</h1>
-<p>Список основних команд, які ми розглянули під час практичної роботи:</p>
 
-<ul>
-<li><code>ssh-keygen -t ed25519 -C "your_email@example.com"</code> — генерація SSH-ключа</li>
-<li><code>cat ~/.ssh/id_ed25519.pub</code> — перегляд та копіювання публічного ключа</li>
-<li><code>git config --global user.name "Name"</code> — налаштування імені в Git</li>
-<li><code>git config --global user.email "email"</code> — налаштування пошти в Git</li>
-<li><code>git clone [url]</code> — клонування репозиторію на комп'ютер</li>
-<li><code>git add .</code> — додавання змінених файлів у чергу на збереження</li>
-<li><code>git commit -m "message"</code> — збереження (знімок) змін із коментарем</li>
-<li><code>git push</code> — відправка комітів на GitHub у хмару</li>
-</ul>
+<h1>Картка співробітника</h1>
+
+<div class="card">
+<img src="kotik.jpg" alt="Фото профілю">
+
+<h3>Марина Гребінь</h3>
+<div class="role"> Веб-розробник</div>
+<div class="description">Вивчаю Веб-розробку, пишу код.</div>
+
+<hr>
+
+<div class="card-footer">
+<a href="https://github.com/marynahrebin" target="_blank">Детальніше</a>
+</div>
+</div>
+
 </body>
 </html>
