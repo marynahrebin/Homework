@@ -1,22 +1,123 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Мої команди термінала</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design and layout</title>
+<link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
-<h1>Команди термінала та Git</h1>
-<p>Список основних команд, які ми розглянули під час практичної роботи:</p>
 
-<ul>
-<li><code>ssh-keygen -t ed25519 -C "your_email@example.com"</code> — генерація SSH-ключа</li>
-<li><code>cat ~/.ssh/id_ed25519.pub</code> — перегляд та копіювання публічного ключа</li>
-<li><code>git config --global user.name "Name"</code> — налаштування імені в Git</li>
-<li><code>git config --global user.email "email"</code> — налаштування пошти в Git</li>
-<li><code>git clone [url]</code> — клонування репозиторію на комп'ютер</li>
-<li><code>git add .</code> — додавання змінених файлів у чергу на збереження</li>
-<li><code>git commit -m "message"</code> — збереження (знімок) змін із коментарем</li>
-<li><code>git push</code> — відправка комітів на GitHub у хмару</li>
+<div class="top-section">
+<div class="container">
+<header>
+<nav>
+<ul class="nav-list">
+<li><a href="#top" class="active">HOMEPAGE</a></li>
+<li><a href="#about">ABOUT AUTHOR</a></li>
+<li><a href="#works">WORKS</a></li>
+<li><a href="#process">PROCESS</a></li>
+<li><a href="#contacts">CONTACTS</a></li>
 </ul>
+</nav>
+</header>
+
+<section class="hero" id="top">
+<h1>Design and layout</h1>
+<p>Lorem Ipsum is fish text often used in print and web design. Lorem Ipsum has been the standard "fish" for Latin texts since the early 16th century.</p>
+<a href="#contacts" class="btn">WRITE ME</a>
+</section>
+</div>
+</div>
+
+<main>
+<section class="about" id="about">
+<div class="container">
+<h2>About me</h2>
+<p>Lorem Ipsum is fish text often used in print and web design. Lorem Ipsum has been the standard "fish" for Latin texts since the early 16th century.</p>
+</div>
+</section>
+
+<section class="stats" id="works">
+<div class="container">
+<div class="stats-grid">
+<div class="stat-item">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+<rect x="3" y="4" width="18" height="14" rx="1"/>
+<line x1="8" y1="21" x2="16" y2="21"/>
+<line x1="12" y1="18" x2="12" y2="21"/>
+</svg>
+<div class="stat-number">40+</div>
+<div class="stat-label">projects</div>
+</div>
+<div class="stat-item">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+<rect x="3" y="4" width="18" height="14" rx="1"/>
+<line x1="8" y1="21" x2="16" y2="21"/>
+<line x1="12" y1="18" x2="12" y2="21"/>
+</svg>
+<div class="stat-number">40+</div>
+<div class="stat-label">projects</div>
+</div>
+<div class="stat-item">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+<rect x="3" y="4" width="18" height="14" rx="1"/>
+<line x1="8" y1="21" x2="16" y2="21"/>
+<line x1="12" y1="18" x2="12" y2="21"/>
+</svg>
+<div class="stat-number">40+</div>
+<div class="stat-label">projects</div>
+</div>
+<div class="stat-item">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+<rect x="3" y="4" width="18" height="14" rx="1"/>
+<line x1="8" y1="21" x2="16" y2="21"/>
+<line x1="12" y1="18" x2="12" y2="21"/>
+</svg>
+<div class="stat-number">40+</div>
+<div class="stat-label">projects</div>
+</div>
+<div class="stat-item">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+<rect x="3" y="4" width="18" height="14" rx="1"/>
+<line x1="8" y1="21" x2="16" y2="21"/>
+<line x1="12" y1="18" x2="12" y2="21"/>
+</svg>
+<div class="stat-number">40+</div>
+<div class="stat-label">projects</div>
+</div>
+<div class="stat-item">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+<rect x="3" y="4" width="18" height="14" rx="1"/>
+<line x1="8" y1="21" x2="16" y2="21"/>
+<line x1="12" y1="18" x2="12" y2="21"/>
+</svg>
+<div class="stat-number">40+</div>
+<div class="stat-label">projects</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="process" id="process">
+<div class="container">
+<h2>How do I work</h2>
+<p class="subtitle">Lorem Ipsum is fish text often used in print and web design. Lorem Ipsum has been the standard "fish" for Latin texts since the early 16th century.</p>
+
+<div class="video-box">
+<img src="imagescode-preview.jpg
+" alt="How do I work preview">
+</div>
+</div>
+</section>
+</main>
+
+<footer class="footer" id="contacts">
+<div class="container">
+<div class="footer-author">John Smith</div>
+<div class="footer-copy">(c) 2018. All rights reserved.</div>
+</div>
+</footer>
+
 </body>
 </html>
